@@ -1,0 +1,8 @@
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.venv/
+*.progress.json
+/test_books/
+*_按章节总结.epub
+*_按章节总结.txt
